@@ -1,5 +1,7 @@
 # YMH219-NotepadApp — Not Defteri
 
+[![Build](https://github.com/meeertysl/YMH219-NotepadApp/actions/workflows/build.yml/badge.svg)](https://github.com/meeertysl/YMH219-NotepadApp/actions/workflows/build.yml)
+
 Notları bilgisayarda kalıcı olarak saklayan bir Windows Forms not defteri uygulaması.
 Notlar **JSON** dosyasına serileştirilir, uygulama her açıldığında otomatik yüklenir.
 Nesne Tabanlı Programlama (YMH 219) dersi ek uygulama ödevidir.
