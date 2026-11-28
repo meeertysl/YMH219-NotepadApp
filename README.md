@@ -50,8 +50,8 @@ NotepadApp/
 ```
 
 ## Ekran Görüntüleri
-![Ana ekran](docs/ekran1.png)
-![Not düzenleme](docs/ekran2.png)
+![Ana ekran](NotepadApp/ekran1.png)
+![Not düzenleme](NotepadApp/ekran2.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Arayüz kod ile oluşturulduğundan Visual Studio tasarımcısında görsel olarak düzenlenemez.
